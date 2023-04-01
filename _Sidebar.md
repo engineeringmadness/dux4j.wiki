@@ -1,6 +1,6 @@
 **DuxJava Sample Implementations**
 
-Core Java CLI tool / Batch Job 
+Core Java CLI tool
 
 https://github.com/compscikaran/test-dux
 
