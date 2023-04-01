@@ -17,5 +17,10 @@ Welcome to Dux, A unidirectional state management system written for Java. The i
 
 **Pure / Idempotent Function** - Given the same inputs, it will return the same output, regardless of the number of times a function is called.
 
+**Side Effects** - Any operation that is not directly related to the final output of the function is called a Side Effect. E.g. of side effects would be interactions with external systems like calling a REST API, querying a database or writing to a file.
+
+**Middleware** - Middleware is a simple function which has access to the store, dispatcher and incoming actions. It intercepts the actions, performs any business logic that may include enhancing the actions received and then forwards then over to the dispatcher.
+
+**Thunk** - Thunk is a special type of action which is not a POJO. Instead it is a function. It gets access to the store and dispatcher and can be used to run async side effects and update the store as a result. This helps the store to manage side effects without corrupting the reducer as the reducer has to be a pure function
 
 ![image](https://user-images.githubusercontent.com/15171039/229263642-14bda76f-7bd9-4d7a-8199-948a5b8be082.png)
