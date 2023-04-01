@@ -37,5 +37,15 @@ Reducer<CombinedState> reducer = Utilities.combineReducer(authorReducer, bookRed
 3. **Compose**- DuxStore also only supports attaching of one middleware function to the store. To overcome this limitation we provide a function similar to combineReducer which takes in multiple middleware functions and returns a single Middleware containing all the functionality of the input middlewares.
 
 ```java
+Middleware<UserProfile> middleware1 = (store, next, action) -> {
+    System.out.println("Old State: " + store.getState());
+    next.accept(action);
+};
 
+Middleware<UserProfile> middleware2 = (store, next, action) -> {
+    next.accept(action);
+    System.out.println("New State: " + store.getState());
+};
+
+Middleware<UserProfile> combined = Utilities.compose(middleware1, middleware2);
 ```
