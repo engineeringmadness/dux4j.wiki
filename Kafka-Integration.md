@@ -11,6 +11,7 @@ properties.setProperty("bootstrap.servers", "localhost:9092");
 
 myStore.initializeKafkaProducer(properties, topicName);
 
+myStore.dispatch(Utilities.actionCreator(ACTION_SET_AUTHOR, new Author(newAuthor)));
 ```
 
 ![image](https://user-images.githubusercontent.com/15171039/229747337-49c19b56-e8d1-4764-97e9-f5fc067922bf.png)
