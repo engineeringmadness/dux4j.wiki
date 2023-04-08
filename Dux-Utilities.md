@@ -6,7 +6,7 @@ Inspired by Redux we also offer some helpful utilities as part of the library to
 myStore.dispatch(Utilities.actionCreator(ACTION_SET_NAME, "Hello there"));
 ```
 
-2. **CombineReduce **- DuxStore only supports one reducer to be attached which is a limitation. This means that for complex applications we could have reducers with a massive ugly switch case statement which has an impact on code readability and maintainability. To solve this this utility function can be used as it takes multiple reducer functions as arguments and returns a single reducer which combines the functionality of all the input reducers. 
+2. **CombineReduce**- DuxStore only supports one reducer to be attached which is a limitation. This means that for complex applications we could have reducers with a massive ugly switch case statement which has an impact on code readability and maintainability. To solve this this utility function can be used as it takes multiple reducer functions as arguments and returns a single reducer which combines the functionality of all the input reducers. 
 
     In below example we have a reducer for updating the author and another reducer for updating the title of a book - 
 ```java
