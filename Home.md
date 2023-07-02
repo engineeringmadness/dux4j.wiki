@@ -3,7 +3,76 @@
 
 Welcome to Dux, A unidirectional state management system written for Java. The implementation is inspired by the Flux Architecture by Facebook and Dan Abramov's library Redux.
 
-**Key Terminologies**
+## Get Started
+
+### How to install it
+
+Add GitHub maven repository to your pom.xml
+```xml
+<distributionManagement>
+    <repository>
+        <id>github</id>
+        <name>GitHub compscikaran Apache Maven Packages</name>
+        <url>https://maven.pkg.github.com/compscikaran/dux-java</url>
+    </repository>
+</distributionManagement>
+```
+
+Add the library as a maven dependency
+```xml
+<dependency>
+    <groupId>org.compscikaran</groupId>
+    <artifactId>dux-java</artifactId>
+    <version>get the latest version from packages section</version>
+</dependency>
+```
+
+### How to use it
+
+> Note: The Slice Builder API is a easier and cleaner approach to building a DuxStore and is recommended as the default. You are still free to use the original DuxStore / DuxStoreBuilder API
+
+1. Create class representing your Application State
+```java
+@Getter
+@Setter
+@AllArgsConstructor
+public class UserProfile implements State {
+    private String name;
+    private String email;
+
+    @Override
+    public UserProfile clone() {
+     //...
+    }
+}
+
+```
+2. Create a new Store slice by passing in initial state and a Reducer function
+```java
+
+
+DuxSlice<UserProfile> slice = new DuxSliceBuilder<UserProfile>()
+                .setInitialState(new UserProfile("Karan Gupta", "karan@hello.com"))
+                .addReducer("setEmail", (action, state) -> {
+                    state.setEmail(action.getPayload().toString());
+                    return state;
+                })
+                .addReducer("setName", (action, state) -> {
+                    state.setName(action.getPayload().toString());
+                    return state;
+                })
+                .addSubscriber((state) -> System.out.println(state))
+                .build();
+
+```
+3. Dispatching Actions
+```java
+Consumer setEmail = slice.getAction("setEmail");
+setEmail.accept(newEmail);
+```
+
+
+## Key Terminologies
 
 **Actions**- just a POJO which specifies an event that has occurred and needs to be handled by the store. It has two mandatory fields - Type which is a string which gives metadata info on what kind of event has occured and Payload which has the data required to update the store
 
