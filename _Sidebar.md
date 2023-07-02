@@ -1,4 +1,4 @@
-## Important Note from Author
+## Important Note
 
 **DuxSlice** is considered to be the default implementation that should be used unless you need some specific feature of the DuxStore like replaceReducer capability.
 
