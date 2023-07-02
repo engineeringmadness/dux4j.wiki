@@ -29,7 +29,7 @@ Add the library as a maven dependency
 
 ### How to use it
 
-> Note: The Slice Builder API is a easier and cleaner approach to building a DuxStore and is recommended as the default. You are still free to use the original DuxStore / DuxStoreBuilder API
+> Note: The Slice API is a easier and modern approach to building a Store and is recommended as the default. You are still free to use the original DuxStore / DuxStoreBuilder API
 
 1. Create class representing your Application State
 ```java
@@ -51,7 +51,7 @@ public class UserProfile implements State {
 ```java
 
 
-DuxSlice<UserProfile> slice = new DuxSliceBuilder<UserProfile>()
+Slice<UserProfile> slice = new DuxSliceBuilder<UserProfile>()
                 .setInitialState(new UserProfile("Karan Gupta", "karan@hello.com"))
                 .addReducer("setEmail", (action, state) -> {
                     state.setEmail(action.getPayload().toString());
