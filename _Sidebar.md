@@ -19,4 +19,4 @@ https://github.com/compscikaran/dux-spring-todo
 
 **CQRS implementation**
 
-https://github/com/compscikaran/dux-cqrs
+https://github.com/compscikaran/dux-cqrs
