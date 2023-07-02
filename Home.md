@@ -92,4 +92,4 @@ setEmail.accept(newEmail);
 
 **Thunk** - Thunk is a special type of action which is not a POJO. Instead it is a function. It gets access to the store and dispatcher and can be used to run async side effects and update the store as a result. This helps the store to manage side effects without corrupting the reducer as the reducer has to be a pure function
 
-![image](https://user-images.githubusercontent.com/15171039/229263642-14bda76f-7bd9-4d7a-8199-948a5b8be082.png)
+![image](https://github.com/compscikaran/dux-java/assets/15171039/22b4f3cf-9767-4f24-b271-615c8177dc99)
