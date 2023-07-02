@@ -21,9 +21,9 @@ Add GitHub maven repository to your pom.xml
 Add the library as a maven dependency
 ```xml
 <dependency>
-    <groupId>org.compscikaran</groupId>
+    <groupId>com.compscikaran</groupId>
     <artifactId>dux-java</artifactId>
-    <version>get the latest version from packages section</version>
+    <version>1.5.2</version>
 </dependency>
 ```
 
