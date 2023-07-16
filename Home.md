@@ -7,23 +7,12 @@ Welcome to Dux, A unidirectional state management system written for Java. The i
 
 ### How to install it
 
-Add GitHub maven repository to your pom.xml
-```xml
-<distributionManagement>
-    <repository>
-        <id>github</id>
-        <name>GitHub compscikaran Apache Maven Packages</name>
-        <url>https://maven.pkg.github.com/compscikaran/dux-java</url>
-    </repository>
-</distributionManagement>
-```
-
 Add the library as a maven dependency
 ```xml
 <dependency>
     <groupId>com.compscikaran</groupId>
     <artifactId>dux-java</artifactId>
-    <version>1.5.2</version>
+    <version>1.9.0</version>
 </dependency>
 ```
 
