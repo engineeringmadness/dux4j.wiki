@@ -1,5 +1,5 @@
 
-# Welcome to the dux-java wiki!
+# Welcome to the dux4j wiki!
 
 Welcome to Dux, A unidirectional state management system written for Java. The implementation is inspired by the Flux Architecture by Facebook and Dan Abramov's library Redux.
 
