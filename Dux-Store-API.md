@@ -1,8 +1,8 @@
 ## Store Interface
 
-Below are the interfaces that define the structure used to interact with dux-java
+Below are the interfaces that define the structure used to interact with dux4j
 
-![Screenshot from 2023-05-20 14-12-01](https://github.com/compscikaran/dux-java/assets/15171039/bfd4417d-2def-432a-b34b-7016c2469547)
+![Screenshot from 2023-05-20 14-12-01](https://github.com/compscikaran/dux4j/assets/15171039/bfd4417d-2def-432a-b34b-7016c2469547)
 
 
 _dispatch_ is the main method on the store which allows users to interact with it by sending actions to it. Actions can be either POJO (Action object) or in the form of a functional interface Thunk.
