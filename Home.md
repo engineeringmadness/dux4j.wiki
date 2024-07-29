@@ -10,9 +10,9 @@ Welcome to Dux, A unidirectional state management system written for Java. The i
 Add the library as a maven dependency
 ```xml
 <dependency>
-    <groupId>com.compscikaran</groupId>
-    <artifactId>dux-java</artifactId>
-    <version>1.9.0</version>
+    <groupId>dev.engineeringmadness</groupId>
+    <artifactId>dux4j</artifactId>
+    <version>2.0.0</version>
 </dependency>
 ```
 
